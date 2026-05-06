@@ -1,0 +1,10 @@
+# Debounce reads this file from ~/.config/debounce/config.toml.
+enabled = true
+threshold_ms = 30
+
+[keys]
+# Override by macOS key code.
+0 = 45
+
+# Or use a supported key name.
+space = 60
